@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+.ruff_cache/
+.DS_Store
+/data/
+/materials/
+/output/
+/artifacts/
+*.zip

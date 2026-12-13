@@ -1,0 +1,39 @@
+{
+  "date": "2026-08-25",
+  "impressions": {
+    "before": {
+      "rows": 2123218,
+      "unique_fid": 2123218,
+      "is_click": "83812",
+      "is_conversion": "5300",
+      "revenue": "247751.41"
+    },
+    "after": {
+      "rows": 2123218,
+      "unique_fid": 2123218,
+      "is_click": "83812",
+      "is_conversion": "5300",
+      "revenue": "247751.41"
+    },
+    "removed": 0,
+    "added": 0
+  },
+  "training": {
+    "before": {
+      "rows": 2123218,
+      "unique_fid": 2123218,
+      "is_click": "83812",
+      "is_conversion": "5300",
+      "amount_usd": "1235412050.21"
+    },
+    "after": {
+      "rows": 2123218,
+      "unique_fid": 2123218,
+      "is_click": "83812",
+      "is_conversion": "5300",
+      "amount_usd": "1235412050.21"
+    },
+    "removed": 0,
+    "added": 0
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "input_root": "../data/dataset",
+  "warehouse_root": "../output/run/warehouse",
+  "reference_data_root": "../output/run/reference",
+  "reports_root": "../output/run/reports",
+  "session_timezone": "UTC"
+}
